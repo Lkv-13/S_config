@@ -73,6 +73,15 @@
       "rgb": "230, 106, 166",
       "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
       "hint": "SIXM",
+      "prerequisites": {
+        "label": "Для гри потрібні:",
+        "links": [
+          {
+            "label": "Rockstar Games Launcher",
+            "url": "https://www.rockstargames.com/ru/newswire/article/89k8a554534523/Download-The-Rockstar-Games-Launcher"
+          }
+        ]
+      },
       "count": "—",
       "total": "—",
       "servers": [
