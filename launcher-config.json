@@ -142,7 +142,7 @@
       ]
     },
     "fivem-enhanced": {
-      "visible": false,
+      "visible": true,
       "name": "FiveM Enhanced",
       "accent": "#ccb678",
       "rgb": "204, 182, 120",
