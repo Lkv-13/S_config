@@ -67,7 +67,7 @@
   ],
   "games": {
     "sixm": {
-      "visible": false,
+      "visible": true,
       "name": "SIXM",
       "accent": "#e66aa6",
       "rgb": "230, 106, 166",
@@ -158,7 +158,7 @@
           "total": "—",
           "tag": "МУЛЬТИПЛЕЙЕР",
           "detailPage": true,
-          "scene": "linear-gradient(135deg, #17181c 0%, #453d2d 55%, #17181c 100%)",
+          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/Unix.jpg')",
           "discordUrl": "https://discord.gg/W6QRvuAtg4",
           "tiktokUrl": null,
           "youtubeUrl": null,
