@@ -142,7 +142,7 @@
       ]
     },
     "fivem-enhanced": {
-      "visible": true,
+      "visible": false,
       "name": "FiveM Enhanced",
       "accent": "#ccb678",
       "rgb": "204, 182, 120",
@@ -179,7 +179,7 @@
       "servers": [
         {
           "name": "Blackwater RP",
-          "endpoint": "",
+          "endpoint": "26.158.9.67:30120",
           "count": "86",
           "total": "200",
           "tag": "РОЛЕПЛЕЙ",
