@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "launcher": {
+    "name": "LKV GameCenter",
+    "version": "1.0.0",
+    "defaultLanguage": "uk",
+    "defaultGame": "fivem"
+  },
+  "news": [
+    {
+      "project": "FIVEM LEGACY",
+      "badge": "ОНОВЛЕННЯ",
+      "date": "2026-11-06",
+      "title": "Осінній вайп вже близько",
+      "text": "Новий сезон, свіжі можливості та особливий старт для кожного.",
+      "image": null
+    },
+    {
+      "project": "BEAMMP",
+      "badge": "ОНОВЛЕННЯ",
+      "date": "2026-11-06",
+      "title": "Нічний заїзд цієї п'ятниці",
+      "text": "Збирай авто, клич друзів і виходь на трасу о 20:00 за Києвом.",
+      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
+    },
+    {
+      "project": "FIVEM LEGACY",
+      "badge": "НОВИНА",
+      "date": "2026-11-05",
+      "title": "Нові маршрути для міських служ",
+      "text": "Досліджуй оновлені райони міста та відкривай нові точки взаємодії для мешканців і служб.",
+      "image": null
+    },
+    {
+      "project": "BEAMMP",
+      "badge": "ПОДІЯ",
+      "date": "2026-12-17",
+      "dateTime": "2026-12-17T16:00:00+02:00",
+      "title": "Спільний круїз вихідного дня",
+      "text": "Приєднуйся до колони гравців, обирай улюблене авто та вирушай у спокійну подорож разом зі спільнотою.",
+      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
+    },
+    {
+      "project": "REDM",
+      "badge": "АНОНС",
+      "date": "2026-11-04",
+      "title": "Готуємо нові пригоди на Дикому Заході",
+      "text": "Попереду нові спільні мандрівки, зустрічі та історії. Слідкуй за новинами про запуск проєкту.",
+      "image": null
+    },
+    {
+      "project": "BEAMMP",
+      "badge": "ОНОВЛЕННЯ",
+      "date": "2026-11-03",
+      "title": "Зустрічайся з друзями на трасі",
+      "text": "Збирай компанію, налаштовуй авто та випробовуй нові маршрути у спільних заїздах.",
+      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
+    },
+    {
+      "project": "FIVEM LEGACY",
+      "badge": "НОВИНА",
+      "date": "2026-11-03",
+      "title": "Дякуємо, що будуєте місто разом",
+      "text": "Ваші історії та пропозиції допомагають розвивати LKV District. Діліться враженнями зі спільнотою.",
+      "image": null
+    }
+  ],
+  "games": {
+    "sixm": {
+      "visible": false,
+      "name": "SIXM",
+      "accent": "#e66aa6",
+      "rgb": "230, 106, 166",
+      "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
+      "hint": "SIXM",
+      "count": "—",
+      "total": "—",
+      "servers": [
+        {
+          "name": "Flamingo RP",
+          "endpoint": "",
+          "count": "—",
+          "total": "—",
+          "tag": "РОЛЕПЛЕЙ",
+          "detailPage": true,
+          "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
+          "descriptionUk": "Рольовий сервер Flamingo RP для SIXM."
+        }
+      ]
+    },
+    "fivem": {
+      "visible": true,
+      "name": "FiveM Legacy",
+      "accent": "#54cf83",
+      "rgb": "84, 207, 131",
+      "scene": "linear-gradient(135deg, #17181c 0%, #293b34 55%, #17181c 100%)",
+      "hint": "Потрібна встановлена GTA V",
+      "count": "342",
+      "total": "500",
+      "servers": [
+        {
+          "name": "[LSD]┃Los Santos Diamond",
+          "endpoint": "",
+          "count": "—",
+          "total": "48",
+          "tag": "РОЛЕПЛЕЙ",
+          "detailPage": true,
+          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/LSD.jpg')",
+          "discordUrl": "https://discord.gg/rdMkZS6nEP",
+          "discordIcon": "https://cdn.discordapp.com/icons/1334152040179568690/16438fbc61fc59ca8441cb777f95eb43.png?size=128",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "Рольовий сервер FiveM Los Santos Diamond."
+        },
+        {
+          "name": "[LSA]┃Los Santos Apocalypse",
+          "endpoint": "26.158.9.67:30120",
+          "count": "528",
+          "total": "2000",
+          "tag": "ЗОМБІ РП",
+          "detailPage": true,
+          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/LostSantos.png')",
+          "discordUrl": "https://discord.gg/z8PEuxNGmy",
+          "discordIcon": "https://cdn.discordapp.com/icons/1475542251663786045/cb6246616ef663ece4fe7d89c6d5cb0c.png?size=128",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "Лос-Сантос охопив зомбі-апокаліпсис. Досліджуй місто, борись за виживання та створи власну історію серед хаосу."
+        },
+        {
+          "name": "[GTA]┃MOST WANTED",
+          "endpoint": "",
+          "count": "213",
+          "total": "2000",
+          "tag": "РОЛЕПЛЕЙ",
+          "detailPage": true,
+          "scene": null,
+          "discordUrl": "https://discord.gg/PMCqukQHM7",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "Рольовий сервер MOST WANTED для FiveM."
+        }
+      ]
+    },
+    "fivem-enhanced": {
+      "visible": true,
+      "name": "FiveM Enhanced",
+      "accent": "#ccb678",
+      "rgb": "204, 182, 120",
+      "scene": null,
+      "hint": "Потрібна встановлена GTA V",
+      "count": "—",
+      "total": "—",
+      "servers": [
+        {
+          "name": "UNIX",
+          "endpoint": "",
+          "count": "—",
+          "total": "—",
+          "tag": "МУЛЬТИПЛЕЙЕР",
+          "detailPage": true,
+          "scene": "linear-gradient(135deg, #17181c 0%, #453d2d 55%, #17181c 100%)",
+          "discordUrl": "https://discord.gg/W6QRvuAtg4",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "Рольовий сервер UNIX для FiveM Enhanced."
+        }
+      ]
+    },
+    "rdr2": {
+      "visible": true,
+      "name": "RedM",
+      "accent": "#e34b4b",
+      "rgb": "227, 75, 75",
+      "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/RDR2.jpg')",
+      "descriptionUk": "Дикий Захід не знає жалю, а кожен вибір має свою ціну.\nТут кожен має власну історію, кожен переслідує свої цілі, а доля залежить лише від тебе.",
+      "hint": "Потрібна встановлена Red Dead Redemption 2",
+      "count": "86",
+      "total": "200",
+      "servers": [
+        {
+          "name": "Blackwater RP",
+          "endpoint": "",
+          "count": "86",
+          "total": "200",
+          "tag": "РОЛЕПЛЕЙ",
+          "discordUrl": "https://discord.gg/dacDaQZZh",
+          "discordIcon": "https://cdn.discordapp.com/icons/1508146161326755991/f4197a750e0161aa3406c1ffe3ce4483.png?size=128",
+          "tiktokUrl": null,
+          "youtubeUrl": null
+        }
+      ]
+    },
+    "beammp": {
+      "visible": true,
+      "name": "BeamMP",
+      "accent": "#ff6600",
+      "rgb": "255, 102, 0",
+      "scene": "url('BeamMP-1.jpg')",
+      "descriptionUk": "Обери сервер: стандартний транспорт і карти або контент із модифікаціями.",
+      "hint": "Потрібен встановлений BeamNG.drive",
+      "count": "—",
+      "total": "—",
+      "discordUrl": "https://discord.gg/hsaryeD3gE",
+      "discordIcon": "https://cdn.discordapp.com/icons/1475177339892666480/75f3be652f2ed503eff31b0296292fee.png?size=128",
+      "servers": [
+        {
+          "name": "[NOT]┃NOTEXTURE S",
+          "endpoint": "",
+          "sidebarName": "[NOT]┃NOTEXTURE S",
+          "cardName": "NOTEXTURE S",
+          "count": "—",
+          "total": "10",
+          "tag": "БЕЗ МОДІВ",
+          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-1.jpg')",
+          "maxPlayers": 10,
+          "maxCarsPerPlayer": 5,
+          "mapName": "Italy",
+          "host": null,
+          "port": null,
+          "discordUrl": "https://discord.gg/hsaryeD3gE",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "На сервері доступні стандартний транспорт і карти BeamNG.drive без модифікацій."
+        },
+        {
+          "name": "[NOT]┃NOTEXTURE М",
+          "endpoint": "",
+          "sidebarName": "[NOT]┃NOTEXTURE М",
+          "cardName": "NOTEXTURE М",
+          "count": "—",
+          "total": "20",
+          "tag": "МОДИ",
+          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-2.jpg')",
+          "maxPlayers": 20,
+          "maxCarsPerPlayer": 5,
+          "mapName": "San Andreas",
+          "host": null,
+          "port": null,
+          "discordUrl": "https://discord.gg/hsaryeD3gE",
+          "tiktokUrl": null,
+          "youtubeUrl": null,
+          "descriptionUk": "На сервері доступні транспорт і карти з модифікаціями. \nПід час першого входу на сервер усі необхідні файли завантажаться автоматично — нічого докачувати не потрібно."
+        }
+      ]
+    }
+  }
+}
