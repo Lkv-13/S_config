@@ -95,6 +95,79 @@
       "rgb": "84, 207, 131",
       "scene": "linear-gradient(135deg, #17181c 0%, #293b34 55%, #17181c 100%)",
       "hint": "Потрібна встановлена GTA V",
+      "prerequisites": {
+        "label": "Для гри потрібні:",
+        "links": [
+          {
+            "label": "GTA V Legacy",
+            "url": "https://store.steampowered.com/app/271590/Grand_Theft_Auto_V_Legacy/"
+          },
+          {
+            "label": "Rockstar Games Launcher",
+            "url": "https://www.rockstargames.com/ru/newswire/article/89k8a554534523/Download-The-Rockstar-Games-Launcher"
+          },
+          {
+            "label": "FiveM",
+            "url": "https://fivem.net/"
+          }
+        ],
+        "requirements": {
+          "title": "Системні вимоги GTA V Legacy",
+          "platform": "Потрібні 64-розрядні процесор і операційна система.",
+          "minimum": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core 2 Quad Q6600, 2,40 ГГц (4 ядра) або AMD Phenom 9850 Quad-Core, 2,5 ГГц (4 ядра)"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "4 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce 9800 GT (1 ГБ) або AMD HD 4870 (1 ГБ; DirectX 10, 10.1 або 11)"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "125 ГБ"
+            },
+            {
+              "label": "Звукова карта",
+              "value": "Повністю сумісна з DirectX 10"
+            }
+          ],
+          "recommended": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core i5-3470, 3,2 ГГц (4 ядра) або AMD FX-8350, 4 ГГц (8 ядер)"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "8 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce GTX 660 (2 ГБ) або AMD HD 7870 (2 ГБ)"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "125 ГБ"
+            },
+            {
+              "label": "Звукова карта",
+              "value": "Повністю сумісна з DirectX 10"
+            }
+          ]
+        }
+      },
       "count": "342",
       "total": "500",
       "servers": [
@@ -148,6 +221,83 @@
       "rgb": "204, 182, 120",
       "scene": null,
       "hint": "Потрібна встановлена GTA V",
+      "prerequisites": {
+        "label": "Для гри потрібні:",
+        "links": [
+          {
+            "label": "GTA V Enhanced",
+            "url": "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/"
+          },
+          {
+            "label": "Rockstar Games Launcher",
+            "url": "https://www.rockstargames.com/ru/newswire/article/89k8a554534523/Download-The-Rockstar-Games-Launcher"
+          },
+          {
+            "label": "FiveM",
+            "url": "https://fivem.net/"
+          }
+        ],
+        "requirements": {
+          "title": "Системні вимоги GTA V Enhanced",
+          "platform": "Потрібні 64-розрядні процесор і операційна система.",
+          "minimum": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (з останнім пакетом оновлень)"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core i7-4770 або AMD FX-9590"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "8 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce GTX 1630 (4 ГБ відеопам’яті) або AMD Radeon RX 6400 (4 ГБ відеопам’яті)"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "105 ГБ на SSD"
+            },
+            {
+              "label": "Звукова карта",
+              "value": "Сумісна з DirectX 10"
+            }
+          ],
+          "recommended": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 11"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core i5-9600K або AMD Ryzen 5 3600"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "16 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce RTX 3060 (8 ГБ відеопам’яті) або AMD Radeon RX 6600 XT (8 ГБ відеопам’яті)"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "105 ГБ на SSD"
+            },
+            {
+              "label": "Звук",
+              "value": "Аудіосистема, сумісна з Windows Spatial Sound. Для Dolby Atmos потрібна аудіосистема з його підтримкою."
+            },
+            {
+              "label": "Додатково",
+              "value": "SSD із підтримкою DirectStorage"
+            }
+          ]
+        }
+      },
       "count": "—",
       "total": "—",
       "servers": [
@@ -162,7 +312,7 @@
           "discordUrl": "https://discord.gg/W6QRvuAtg4",
           "tiktokUrl": null,
           "youtubeUrl": null,
-          "descriptionUk": "Рольовий сервер UNIX для FiveM Enhanced."
+          "descriptionUk": "Рольовий сервер UNIC для FiveM Enhanced."
         }
       ]
     },
@@ -174,6 +324,87 @@
       "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/RDR2.jpg')",
       "descriptionUk": "Дикий Захід не знає жалю, а кожен вибір має свою ціну.\nТут кожен має власну історію, кожен переслідує свої цілі, а доля залежить лише від тебе.",
       "hint": "Потрібна встановлена Red Dead Redemption 2",
+      "prerequisites": {
+        "label": "Для гри потрібні:",
+        "links": [
+          {
+            "label": "Red Dead Redemption 2",
+            "url": "https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/"
+          },
+          {
+            "label": "Rockstar Games Launcher",
+            "url": "https://www.rockstargames.com/ru/newswire/article/89k8a554534523/Download-The-Rockstar-Games-Launcher"
+          },
+          {
+            "label": "RedM",
+            "url": "https://redm.net/"
+          }
+        ],
+        "requirements": {
+          "title": "Системні вимоги Red Dead Redemption 2",
+          "platform": "Потрібні 64-розрядні процесор і операційна система.",
+          "minimum": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core i5-2500K або AMD FX-6300"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "8 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce GTX 770 (2 ГБ) або AMD Radeon R9 280 (3 ГБ)"
+            },
+            {
+              "label": "Інтернет",
+              "value": "Широкосмугове підключення"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "150 ГБ"
+            },
+            {
+              "label": "Звукова карта",
+              "value": "Сумісна з DirectX"
+            }
+          ],
+          "recommended": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "Intel Core i7-4770K або AMD Ryzen 5 1500X"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "12 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "NVIDIA GeForce GTX 1060 (6 ГБ) або AMD Radeon RX 480 (4 ГБ)"
+            },
+            {
+              "label": "Інтернет",
+              "value": "Широкосмугове підключення"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "150 ГБ"
+            },
+            {
+              "label": "Звукова карта",
+              "value": "Сумісна з DirectX"
+            }
+          ]
+        }
+      },
       "count": "86",
       "total": "200",
       "servers": [
@@ -195,7 +426,7 @@
       "name": "BeamMP",
       "accent": "#ff6600",
       "rgb": "255, 102, 0",
-      "scene": "url('BeamMP-1.jpg')",
+      "scene": null,
       "descriptionUk": "Обери сервер: стандартний транспорт і карти або контент із модифікаціями.",
       "hint": "Потрібен встановлений BeamNG.drive",
       "count": "—",
