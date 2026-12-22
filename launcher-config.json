@@ -197,8 +197,9 @@
         {
           "name": "[LSA]┃Los Santos Apocalypse",
           "endpoint": "26.158.9.67:30120",
-          "count": "528",
-          "total": "2000",
+          "liveStatus": true,
+          "count": "—",
+          "total": "48",
           "tag": "ЗОМБІ РП",
           "detailPage": true,
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/LostSantos.png')",
@@ -451,7 +452,7 @@
           },
           {
             "label": "Radmin VPN",
-            "url": "https://www.radmin-vpn.com/"
+            "url": "https://www.radmin.com/"
           }
         ],
         "requirements": {
