@@ -85,7 +85,8 @@
       "servers": [
         {
           "name": "Flamingo RP",
-          "endpoint": "",
+          "endpoint": "26.158.9.67:30120",
+          "liveStatus": true,
           "tag": "РОЛЕПЛЕЙ",
           "detailPage": true,
           "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
@@ -406,6 +407,7 @@
         {
           "name": "Blackwater RP",
           "endpoint": "26.158.9.67:30120",
+          "liveStatus": true,
           "tag": "РОЛЕПЛЕЙ",
           "discordUrl": "https://discord.gg/dacDaQZZh",
           "discordIcon": "https://cdn.discordapp.com/icons/1508146161326755991/f4197a750e0161aa3406c1ffe3ce4483.png?size=128",
