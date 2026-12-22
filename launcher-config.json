@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "launcher": {
     "name": "LKV GameCenter",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "defaultLanguage": "uk",
     "defaultGame": "fivem"
   },
@@ -438,6 +438,87 @@
       "scene": null,
       "descriptionUk": "Обери сервер: стандартний транспорт і карти або контент із модифікаціями.",
       "hint": "Потрібен встановлений BeamNG.drive",
+      "prerequisites": {
+        "label": "Для гри потрібні:",
+        "links": [
+          {
+            "label": "BeamNG.drive",
+            "url": "https://store.steampowered.com/app/284160/BeamNGdrive/"
+          },
+          {
+            "label": "BeamMP Launcher",
+            "url": "https://beammp.com/ru"
+          }
+        ],
+        "requirements": {
+          "title": "Системні вимоги BeamNG.drive",
+          "platform": "Потрібні 64-розрядні процесор і операційна система.",
+          "minimum": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "AMD Ryzen 5 1600 або Intel Core i5-8400"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "16 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "Щонайменше 6 ГБ відеопам’яті: AMD Radeon RX 570 або NVIDIA GeForce GTX 1060"
+            },
+            {
+              "label": "DirectX",
+              "value": "Версія 11"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "60 ГБ"
+            },
+            {
+              "label": "Додатково",
+              "value": "Модифікації збільшать потрібне місце на диску. Рекомендовано використовувати геймпад."
+            }
+          ],
+          "recommended": [
+            {
+              "label": "Операційна система",
+              "value": "Windows 10 (64-розрядна)"
+            },
+            {
+              "label": "Процесор",
+              "value": "AMD Ryzen 7 3700X або Intel Core i7-9700"
+            },
+            {
+              "label": "Оперативна пам’ять",
+              "value": "32 ГБ"
+            },
+            {
+              "label": "Відеокарта",
+              "value": "Щонайменше 8 ГБ відеопам’яті: AMD RX 6700 або NVIDIA GeForce RTX 3060"
+            },
+            {
+              "label": "DirectX",
+              "value": "Версія 11"
+            },
+            {
+              "label": "Місце на диску",
+              "value": "60 ГБ"
+            },
+            {
+              "label": "VR",
+              "value": "Відеокарта з 10 ГБ відеопам’яті, підтримкою Vulkan та OpenXR"
+            },
+            {
+              "label": "Додатково",
+              "value": "Рекомендована конфігурація розрахована на 1080p. Модифікації збільшать потрібне місце на диску. Рекомендовано використовувати геймпад."
+            }
+          ]
+        }
+      },
       "count": "—",
       "total": "—",
       "discordUrl": "https://discord.gg/hsaryeD3gE",
