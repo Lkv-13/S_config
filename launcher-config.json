@@ -515,7 +515,7 @@
         {
           "name": "[NOT]┃NOTEXTURE S",
           "endpoint": "26.158.9.67:30811",
-          "liveStatus": false,
+          "liveStatus": true,
           "sidebarName": "[NOT]┃NOTEXTURE S",
           "cardName": "NOTEXTURE S",
           "tag": "БЕЗ МОДІВ",
@@ -532,7 +532,7 @@
         {
           "name": "[NOT]┃NOTEXTURE М",
           "endpoint": "26.158.9.67:30812",
-          "liveStatus": false,
+          "liveStatus": true,
           "sidebarName": "[NOT]┃NOTEXTURE М",
           "cardName": "NOTEXTURE М",
           "tag": "МОДИ",
