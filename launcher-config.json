@@ -82,14 +82,10 @@
           }
         ]
       },
-      "count": "—",
-      "total": "—",
       "servers": [
         {
           "name": "Flamingo RP",
           "endpoint": "",
-          "count": "—",
-          "total": "—",
           "tag": "РОЛЕПЛЕЙ",
           "detailPage": true,
           "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
@@ -177,14 +173,11 @@
           ]
         }
       },
-      "count": "342",
-      "total": "500",
       "servers": [
         {
           "name": "[LSD]┃Los Santos Diamond",
-          "endpoint": "",
-          "count": "—",
-          "total": "48",
+          "endpoint": "26.158.9.67:30120",
+          "liveStatus": true,
           "tag": "РОЛЕПЛЕЙ",
           "detailPage": true,
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/LSD.jpg')",
@@ -198,8 +191,6 @@
           "name": "[LSA]┃Los Santos Apocalypse",
           "endpoint": "26.158.9.67:30120",
           "liveStatus": true,
-          "count": "—",
-          "total": "48",
           "tag": "ЗОМБІ РП",
           "detailPage": true,
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/LostSantos.png')",
@@ -211,9 +202,8 @@
         },
         {
           "name": "[GTA]┃MOST WANTED",
-          "endpoint": "",
-          "count": "213",
-          "total": "2000",
+          "endpoint": "26.158.9.67:30120",
+          "liveStatus": true,
           "tag": "РОЛЕПЛЕЙ",
           "detailPage": true,
           "scene": null,
@@ -308,14 +298,11 @@
           ]
         }
       },
-      "count": "—",
-      "total": "—",
       "servers": [
         {
           "name": "UNIC",
-          "endpoint": "",
-          "count": "—",
-          "total": "—",
+          "endpoint": "26.158.9.67:30120",
+          "liveStatus": true,
           "tag": "МУЛЬТИПЛЕЙЕР",
           "detailPage": true,
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/Unix.jpg')",
@@ -415,14 +402,10 @@
           ]
         }
       },
-      "count": "86",
-      "total": "200",
       "servers": [
         {
           "name": "Blackwater RP",
           "endpoint": "26.158.9.67:30120",
-          "count": "86",
-          "total": "200",
           "tag": "РОЛЕПЛЕЙ",
           "discordUrl": "https://discord.gg/dacDaQZZh",
           "discordIcon": "https://cdn.discordapp.com/icons/1508146161326755991/f4197a750e0161aa3406c1ffe3ce4483.png?size=128",
@@ -524,8 +507,6 @@
           ]
         }
       },
-      "count": "—",
-      "total": "—",
       "discordUrl": "https://discord.gg/hsaryeD3gE",
       "discordIcon": "https://cdn.discordapp.com/icons/1475177339892666480/75f3be652f2ed503eff31b0296292fee.png?size=128",
       "servers": [
@@ -534,8 +515,6 @@
           "endpoint": "",
           "sidebarName": "[NOT]┃NOTEXTURE S",
           "cardName": "NOTEXTURE S",
-          "count": "—",
-          "total": "10",
           "tag": "БЕЗ МОДІВ",
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-1.jpg')",
           "maxPlayers": 10,
@@ -553,8 +532,6 @@
           "endpoint": "",
           "sidebarName": "[NOT]┃NOTEXTURE М",
           "cardName": "NOTEXTURE М",
-          "count": "—",
-          "total": "20",
           "tag": "МОДИ",
           "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-2.jpg')",
           "maxPlayers": 20,
