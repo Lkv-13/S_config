@@ -448,6 +448,10 @@
           {
             "label": "BeamMP Launcher",
             "url": "https://beammp.com/ru"
+          },
+          {
+            "label": "Radmin VPN",
+            "url": "https://www.radmin.com/"
           }
         ],
         "requirements": {
