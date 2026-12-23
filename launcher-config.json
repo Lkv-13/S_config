@@ -16,14 +16,6 @@
       "image": null
     },
     {
-      "project": "BEAMMP",
-      "badge": "ОНОВЛЕННЯ",
-      "date": "2026-11-06",
-      "title": "Нічний заїзд цієї п'ятниці",
-      "text": "Збирай авто, клич друзів і виходь на трасу о 20:00 за Києвом.",
-      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
-    },
-    {
       "project": "FIVEM LEGACY",
       "badge": "НОВИНА",
       "date": "2026-11-05",
@@ -32,29 +24,12 @@
       "image": null
     },
     {
-      "project": "BEAMMP",
-      "badge": "ПОДІЯ",
-      "date": "2026-12-17",
-      "dateTime": "2026-12-17T16:00:00+02:00",
-      "title": "Спільний круїз вихідного дня",
-      "text": "Приєднуйся до колони гравців, обирай улюблене авто та вирушай у спокійну подорож разом зі спільнотою.",
-      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
-    },
-    {
       "project": "REDM",
       "badge": "АНОНС",
       "date": "2026-11-04",
       "title": "Готуємо нові пригоди на Дикому Заході",
       "text": "Попереду нові спільні мандрівки, зустрічі та історії. Слідкуй за новинами про запуск проєкту.",
       "image": null
-    },
-    {
-      "project": "BEAMMP",
-      "badge": "ОНОВЛЕННЯ",
-      "date": "2026-11-03",
-      "title": "Зустрічайся з друзями на трасі",
-      "text": "Збирай компанію, налаштовуй авто та випробовуй нові маршрути у спільних заїздах.",
-      "image": "url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80')"
     },
     {
       "project": "FIVEM LEGACY",
@@ -413,138 +388,6 @@
           "discordIcon": "https://cdn.discordapp.com/icons/1508146161326755991/f4197a750e0161aa3406c1ffe3ce4483.png?size=128",
           "tiktokUrl": null,
           "youtubeUrl": null
-        }
-      ]
-    },
-    "beammp": {
-      "visible": true,
-      "name": "BeamMP",
-      "accent": "#ff6600",
-      "rgb": "255, 102, 0",
-      "scene": null,
-      "descriptionUk": "Обери сервер: стандартний транспорт і карти або контент із модифікаціями.",
-      "hint": "Потрібен встановлений BeamNG.drive",
-      "prerequisites": {
-        "label": "Для гри потрібні:",
-        "links": [
-          {
-            "label": "BeamNG.drive",
-            "url": "https://store.steampowered.com/app/284160/BeamNGdrive/"
-          },
-          {
-            "label": "BeamMP Launcher",
-            "url": "https://beammp.com/ru"
-          },
-          {
-            "label": "Radmin VPN",
-            "url": "https://www.radmin.com/"
-          }
-        ],
-        "requirements": {
-          "title": "Системні вимоги BeamNG.drive",
-          "platform": "Потрібні 64-розрядні процесор і операційна система.",
-          "minimum": [
-            {
-              "label": "Операційна система",
-              "value": "Windows 10 (64-розрядна)"
-            },
-            {
-              "label": "Процесор",
-              "value": "AMD Ryzen 5 1600 або Intel Core i5-8400"
-            },
-            {
-              "label": "Оперативна пам’ять",
-              "value": "16 ГБ"
-            },
-            {
-              "label": "Відеокарта",
-              "value": "Щонайменше 6 ГБ відеопам’яті: AMD Radeon RX 570 або NVIDIA GeForce GTX 1060"
-            },
-            {
-              "label": "DirectX",
-              "value": "Версія 11"
-            },
-            {
-              "label": "Місце на диску",
-              "value": "60 ГБ"
-            },
-            {
-              "label": "Додатково",
-              "value": "Модифікації збільшать потрібне місце на диску. Рекомендовано використовувати геймпад."
-            }
-          ],
-          "recommended": [
-            {
-              "label": "Операційна система",
-              "value": "Windows 10 (64-розрядна)"
-            },
-            {
-              "label": "Процесор",
-              "value": "AMD Ryzen 7 3700X або Intel Core i7-9700"
-            },
-            {
-              "label": "Оперативна пам’ять",
-              "value": "32 ГБ"
-            },
-            {
-              "label": "Відеокарта",
-              "value": "Щонайменше 8 ГБ відеопам’яті: AMD RX 6700 або NVIDIA GeForce RTX 3060"
-            },
-            {
-              "label": "DirectX",
-              "value": "Версія 11"
-            },
-            {
-              "label": "Місце на диску",
-              "value": "60 ГБ"
-            },
-            {
-              "label": "VR",
-              "value": "Відеокарта з 10 ГБ відеопам’яті, підтримкою Vulkan та OpenXR"
-            },
-            {
-              "label": "Додатково",
-              "value": "Рекомендована конфігурація розрахована на 1080p. Модифікації збільшать потрібне місце на диску. Рекомендовано використовувати геймпад."
-            }
-          ]
-        }
-      },
-      "discordUrl": "https://discord.gg/hsaryeD3gE",
-      "discordIcon": "https://cdn.discordapp.com/icons/1475177339892666480/75f3be652f2ed503eff31b0296292fee.png?size=128",
-      "servers": [
-        {
-          "name": "[NOT]┃NOTEXTURE S",
-          "endpoint": "26.158.9.67:30811",
-          "liveStatus": true,
-          "sidebarName": "[NOT]┃NOTEXTURE S",
-          "cardName": "NOTEXTURE S",
-          "tag": "БЕЗ МОДІВ",
-          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-1.jpg')",
-          "maxPlayers": 10,
-          "mapName": "Italy",
-          "host": "26.158.9.67",
-          "port": 30811,
-          "discordUrl": "https://discord.gg/hsaryeD3gE",
-          "tiktokUrl": null,
-          "youtubeUrl": null,
-          "descriptionUk": "На сервері доступні стандартний транспорт і карти BeamNG.drive без модифікацій."
-        },
-        {
-          "name": "[NOT]┃NOTEXTURE М",
-          "endpoint": "26.158.9.67:30812",
-          "liveStatus": true,
-          "sidebarName": "[NOT]┃NOTEXTURE М",
-          "cardName": "NOTEXTURE М",
-          "tag": "МОДИ",
-          "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/BeamMP-2.jpg')",
-          "maxPlayers": 20,
-          "mapName": "San Andreas",
-          "host": "26.158.9.67",
-          "port": 30812,
-          "discordUrl": "https://discord.gg/hsaryeD3gE",
-          "tiktokUrl": null,
-          "youtubeUrl": null,
-          "descriptionUk": "На сервері доступні транспорт і карти з модифікаціями. \nПід час першого входу на сервер усі необхідні файли завантажаться автоматично — нічого докачувати не потрібно."
         }
       ]
     }
