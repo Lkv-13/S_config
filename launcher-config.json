@@ -377,7 +377,7 @@
       "servers": [
         {
           "name": "Blackwater RP",
-          "endpoint": "26.158.9.67:30123",
+          "endpoint": "26.158.9.67:30120",
           "liveStatus": true,
           "tag": "РОЛЕПЛЕЙ",
           "discordUrl": "https://discord.gg/dacDaQZZh",
