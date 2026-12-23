@@ -42,7 +42,7 @@
   ],
   "games": {
     "sixm": {
-      "visible": true,
+      "visible": false,
       "name": "SIXM",
       "accent": "#e66aa6",
       "rgb": "230, 106, 166",
