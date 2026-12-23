@@ -47,7 +47,6 @@
       "accent": "#e66aa6",
       "rgb": "230, 106, 166",
       "scene": "linear-gradient(135deg, #17181c 0%, #432638 55%, #17181c 100%)",
-      "hint": "SIXM",
       "prerequisites": {
         "label": "Для гри потрібні:",
         "links": [
@@ -75,7 +74,6 @@
       "accent": "#54cf83",
       "rgb": "84, 207, 131",
       "scene": "linear-gradient(135deg, #17181c 0%, #293b34 55%, #17181c 100%)",
-      "hint": "Потрібна встановлена GTA V",
       "prerequisites": {
         "label": "Для гри потрібні:",
         "links": [
@@ -196,7 +194,6 @@
       "accent": "#ccb678",
       "rgb": "204, 182, 120",
       "scene": null,
-      "hint": "Потрібна встановлена GTA V",
       "prerequisites": {
         "label": "Для гри потрібні:",
         "links": [
@@ -296,7 +293,6 @@
       "rgb": "227, 75, 75",
       "scene": "url('https://r2.fivemanage.com/YQ8ZbiM9Rvh0aqYm2ised/RDR2.jpg')",
       "descriptionUk": "Дикий Захід не знає жалю, а кожен вибір має свою ціну.\nТут кожен має власну історію, кожен переслідує свої цілі, а доля залежить лише від тебе.",
-      "hint": "Потрібна встановлена Red Dead Redemption 2",
       "prerequisites": {
         "label": "Для гри потрібні:",
         "links": [
